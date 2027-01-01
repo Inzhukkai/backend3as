@@ -1,22 +1,11 @@
 # Assignment 3 — Personal Portfolio Management System
 
 ## Student Information
-- **Name:** [Your Name]
-- **Group:** [Your Group]
-- **Course:** Backend Development
-
-## Project Description
-
-This project is a Personal Portfolio Management System.
-
-It is a REST API built with Node.js, Express.js and PostgreSQL.
-
-The API allows users to create, read, update and delete professional profiles.
-
-Profile data is stored in a PostgreSQL database.
+- **Name:** Inzhu Abdirasul
+- **Group:** SE-2512
 
 ## Technologies Used
-
+- gpt
 - Node.js
 - Express.js
 - PostgreSQL
@@ -82,7 +71,7 @@ PGHOST=localhost
 PGPORT=5432
 PGDATABASE=portfolio_db
 PGUSER=postgres
-PGPASSWORD=your_password
+PGPASSWORD=
 ```
 
 Do not upload the `.env` file to GitHub.
