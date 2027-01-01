@@ -1,0 +1,15 @@
+{
+  "name": "assignment-3-portfolio-api",
+  "version": "1.0.0",
+  "description": "Simple Express and PostgreSQL API for Assignment 3",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
